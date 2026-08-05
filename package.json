@@ -1,0 +1,13 @@
+{
+  "name": "esboco-vivo",
+  "version": "1.0.0",
+  "description": "Converte esboços desenhados à mão em ilustrações digitais com IA",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5"
+  }
+}
